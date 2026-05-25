@@ -6,11 +6,9 @@
     <title>Document</title>
 </head>
 <body>
- <h1> Hello,{{name}} age{{age}}</h1>
-{% if age > 18 %}
- <p>You are an adult.</p>
-{% else %}
- <p>You are a minor.</p>
-{% endif %}
+    {%for product in products%}
+    Name:{{product.name}}
+    Price:{{product.price}}
+    {% endfor %}
 </body>
 </html>

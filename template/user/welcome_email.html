@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome Email</title>
+</head>
+<body style="margin:0; padding:0; background-color:#f4f7fb; font-family:Arial, Helvetica, sans-serif;">
+
+    <table width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#f4f7fb; padding:40px 0;">
+        <tr>
+            <td align="center">
+
+                <!-- Main Container -->
+                <table width="600" cellpadding="0" cellspacing="0" border="0"
+                    style="background-color:#ffffff; border-radius:12px; overflow:hidden; box-shadow:0 4px 10px rgba(0,0,0,0.08);">
+
+                    <!-- Header -->
+                    <tr>
+                        <td align="center"
+                            style="background:linear-gradient(135deg, #4f46e5, #7c3aed); padding:40px 20px;">
+                            
+                            <h1 style="color:#ffffff; margin:0; font-size:32px;">
+                                Welcome {{ username }} 🎉
+                            </h1>
+
+                            <p style="color:#e0e7ff; margin-top:10px; font-size:16px;">
+                                We're excited to have you on board.
+                            </p>
+                        </td>
+                    </tr>
+
+                    <!-- Content -->
+                    <tr>
+                        <td style="padding:40px 35px; color:#374151;">
+
+                            <h2 style="margin-top:0; color:#111827;">
+                                Thank you for registering!
+                            </h2>
+
+                            <p style="font-size:16px; line-height:1.7;">
+                                Your account has been successfully created and you are now part of our platform.
+                            </p>
+
+                            <p style="font-size:16px; line-height:1.7;">
+                                You can now explore features, manage your profile, and get started right away.
+                            </p>
+
+                            <!-- Button -->
+                            <table cellpadding="0" cellspacing="0" border="0" style="margin:30px 0;">
+                                <tr>
+                                    <td align="center" bgcolor="#4f46e5" style="border-radius:8px;">
+                                        <a href="{{ activation_link }}"
+                                            style="display:inline-block; padding:14px 28px; font-size:16px; color:#ffffff; text-decoration:none; font-weight:bold;">
+                                        Activate Account
+                                        </a>
+                                    </td>
+                                </tr>
+                            </table>
+
+                            <p style="font-size:15px; color:#6b7280;">
+                                If you have any questions, feel free to contact our support team anytime.
+                            </p>
+
+                        </td>
+                    </tr>
+
+                    <!-- Footer -->
+                    <tr>
+                        <td align="center"
+                            style="padding:25px; background-color:#f9fafb; border-top:1px solid #e5e7eb;">
+
+                            <p style="margin:0; color:#6b7280; font-size:14px;">
+                                Regards,<br>
+                                <strong>Team Astra</strong>
+                            </p>
+
+                            <p style="margin-top:12px; font-size:12px; color:#9ca3af;">
+                                Django Platform. All rights reserved.
+                            </p>
+
+                        </td>
+                    </tr>
+
+                </table>
+
+            </td>
+        </tr>
+    </table>
+
+</body>
+</html>

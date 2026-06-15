@@ -38,6 +38,7 @@ INSTALLED_APPS = [
     'django.contrib.messages',
     'django.contrib.staticfiles',
     'home',
+    'users',
 ]
 
 MIDDLEWARE = [
@@ -49,7 +50,10 @@ MIDDLEWARE = [
     'django.contrib.messages.middleware.MessageMiddleware',
     'django.middleware.clickjacking.XFrameOptionsMiddleware',
 ]
+AUTH_USER_MODEL='users.CustomUser'
 
+LOGIN_URL='login'
+LOGOUT_REDIRECT_URL='home'
 ROOT_URLCONF = 'config.urls'
 
 TEMPLATES = [
@@ -111,8 +115,23 @@ USE_I18N = True
 
 USE_TZ = True
 
+#SMTP Mail
+EMAIL_BACKEND='django.core.mail.backends.smtp.EmailBackend'
+EMAIL_HOST='smtp.gmail.com'
+EMAIL_PORT=587
+EMAIL_USE_TLS=True
+EMAIL_HOST_USER='iamversacegod@gmail.com'
+EMAIL_HOST_PASSWORD='kmjywbitmnojfpva'
+
+
+CELERY_BROKER_URL='redis://localhost:6379/0'
+CELERY_RESULT_BACKEND=CELERY_BROKER_URL
+
+
+
 
 # Static files (CSS, JavaScript, Images)
 # https://docs.djangoproject.com/en/6.0/howto/static-files/
-
 STATIC_URL = 'static/'
+STATICFILES_DIRS=[BASE_DIR/'static']
+
